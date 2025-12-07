@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A29BD7A5-2BED-4504-A5BA-53344CB565E4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DBLABPROJECT</RootNamespace>
+    <AssemblyName>DBLABPROJECT</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin_dashboard.Designer.cs">
+      <DependentUpon>Admin_dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin_user-and_organizer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin_user-and_organizer.Designer.cs">
+      <DependentUpon>admin_user-and_organizer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendee_management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ATTENDEE_MANAGEMENT.Designer.cs">
+      <DependentUpon>Attendee_management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="complaint_resolution.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Contract_and_payment_tracking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Contract_and_payment_tracking.Designer.cs">
+      <DependentUpon>Contract_and_payment_tracking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Create_event.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CREATEEVENT.Designer.cs">
+      <DependentUpon>Create_event.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Eventbook_and_booking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Eventbook_and_booking.Designer.cs">
+      <DependentUpon>Eventbook_and_booking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Event_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EVENTDASHBORAD.Designer.cs">
+      <DependentUpon>Event_dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Event_analytics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EVENT_ANALYTICS.Designer.cs">
+      <DependentUpon>Event_analytics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="event_approval_and_category_management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="event_approval_and_category_management.Designer.cs">
+      <DependentUpon>event_approval_and_category_management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feedback_moderation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feedback_moderation.Designer.cs">
+      <DependentUpon>Feedback_moderation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Front_page.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRONTPAGE.Designer.cs">
+      <DependentUpon>Front_page.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LOGIN.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Organizer_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ORGANIZERDASHBOARD.Designer.cs">
+      <DependentUpon>Organizer_dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Organizer-registration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Organizer-registration.Designer.cs">
+      <DependentUpon>Organizer-registration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Registration_signup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REGISTRATIONSIGNUP.Designer.cs">
+      <DependentUpon>Registration_signup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports_and_platform_analytics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports_and_platform_analytics.Designer.cs">
+      <DependentUpon>Reports_and_platform_analytics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Resource_and_vendor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Resource_and_vendor.Designer.cs">
+      <DependentUpon>Resource_and_vendor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Review-and_feedback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Review-and_feedback.Designer.cs">
+      <DependentUpon>Review-and_feedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="service_and_sponsership_biding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="service_and_sponsership_biding.Designer.cs">
+      <DependentUpon>service_and_sponsership_biding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sign_up.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sign_up.Designer.cs">
+      <DependentUpon>Sign_up.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ticket_and_checkin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ticket_and_checkin.Designer.cs">
+      <DependentUpon>Ticket_and_checkin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ticket_and_sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ticket_and_sales.Designer.cs">
+      <DependentUpon>Ticket_and_sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_profile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_profile.Designer.cs">
+      <DependentUpon>User_profile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="vendor_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="vendor_dashboard.Designer.cs">
+      <DependentUpon>vendor_dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Vendor_registration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vendor_registration.Designer.cs">
+      <DependentUpon>Vendor_registration.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Admin_dashboard.resx">
+      <DependentUpon>Admin_dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin_user-and_organizer.resx">
+      <DependentUpon>admin_user-and_organizer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ATTENDEE_MANAGEMENT.resx">
+      <DependentUpon>Attendee_management.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="complaint_resolution.resx">
+      <DependentUpon>complaint_resolution.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Contract_and_payment_tracking.resx">
+      <DependentUpon>Contract_and_payment_tracking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CREATEEVENT.resx">
+      <DependentUpon>Create_event.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Eventbook_and_booking.resx">
+      <DependentUpon>Eventbook_and_booking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EVENTDASHBORAD.resx">
+      <DependentUpon>Event_dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EVENT_ANALYTICS.resx">
+      <DependentUpon>Event_analytics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="event_approval_and_category_management.resx">
+      <DependentUpon>event_approval_and_category_management.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feedback_moderation.resx">
+      <DependentUpon>Feedback_moderation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRONTPAGE.resx">
+      <DependentUpon>Front_page.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LOGIN.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ORGANIZERDASHBOARD.resx">
+      <DependentUpon>Organizer_dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Organizer-registration.resx">
+      <DependentUpon>Organizer-registration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="REGISTRATIONSIGNUP.resx">
+      <DependentUpon>Registration_signup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports_and_platform_analytics.resx">
+      <DependentUpon>Reports_and_platform_analytics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resource_and_vendor.resx">
+      <DependentUpon>Resource_and_vendor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Review-and_feedback.resx">
+      <DependentUpon>Review-and_feedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="service_and_sponsership_biding.resx">
+      <DependentUpon>service_and_sponsership_biding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sign_up.resx">
+      <DependentUpon>Sign_up.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ticket_and_checkin.resx">
+      <DependentUpon>Ticket_and_checkin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ticket_and_sales.resx">
+      <DependentUpon>Ticket_and_sales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_profile.resx">
+      <DependentUpon>User_profile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="vendor_dashboard.resx">
+      <DependentUpon>vendor_dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vendor_registration.resx">
+      <DependentUpon>Vendor_registration.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\decorated-banquet-hall-with-flowers.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backgroundiumage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pexels-teddy-2263436.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pexels-monica-713149.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pexels-katriengrevendonck-2101488.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pexels-pixabay-269140.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
